@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Himalaya Store</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+  <link rel="stylesheet" href="style.css" />
+
+</head>
+
+<body>
+
+  <!-- Navbar -->
+  <header class="navbar">
+    <div class="container nav-container">
+      <div class="left-area">
+        <img src="images/Logo-White.png" alt="Himalaya Logo" class="logo" />
+        <div class="brand-name">Himalaya Store</div>
+      </div>
+
+      <nav class="nav-links" id="nav-links">
+        <a href="#home">Home</a>
+        <a href="#categories">Categories</a>
+        <a href="#products">Products</a>
+        <a href="#contact">Contact</a>
+      </nav>
+
+      <div class="menu-icons">
+        <button id="cart-icon">
+          🛒 <span id="cart-count">0</span>
+        </button>
+        <div class="hamburger" id="hamburger">☰</div>
+      </div>
+    </div>
+  </header>
+
+  <section id="why" class="why-choose-section">
+    <div class="container">
+      <h2>Why Choose Himalaya Store?</h2>
+      <div class="reasons">
+        <div class="reason">
+          <i class="fas fa-leaf"></i>
+          <h3>100% Herbal</h3>
+          <p>All our products are made with natural, chemical-free ingredients.</p>
+        </div>
+        <div class="reason">
+          <i class="fas fa-truck"></i>
+          <h3>Fast Delivery</h3>
+          <p>Nationwide delivery with 2–4 working day shipping.</p>
+        </div>
+        <div class="reason">
+          <i class="fas fa-undo-alt"></i>
+          <h3>Easy Returns</h3>
+          <p>Simple and worry-free return policy within 7 days.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Hero Section -->
+  <section class="hero" id="home">
+    <div class="hero-text">
+      <h1>Welcome to Himalaya</h1>
+      <p>Pure. Herbal. Trusted.</p>
+      <a href="#products" class="btn">Shop Now</a>
+    </div>
+  </section>
+
+  <!-- Categories -->
+  <section class="categories" id="categories">
+    <h2>Categories</h2>
+    <div class="category-buttons">
+      <button onclick="filterProducts('all')">All</button>
+      <button onclick="filterProducts('face')">Face Care</button>
+      <button onclick="filterProducts('hair')">Hair Care</button>
+      <button onclick="filterProducts('wellness')">Wellness</button>
+    </div>
+  </section>
+
+  <!-- Products Section -->
+  <section class="products" id="products">
+    <h2>Our Products</h2>
+    <div class="product-grid" id="product-grid">
+      <!-- Products injected by JS -->
+    </div>
+  </section>
+
+  <!-- Cart Sidebar -->
+  <aside id="cart-sidebar" class="cart-sidebar hidden">
+    <h3>Your Cart</h3>
+    <ul id="cart-items"></ul>
+    <h4>Total: ₹<span id="total">0</span></h4>
+    <button onclick="checkout()">Checkout</button>
+    <button onclick="toggleCart()">Close</button>
+  </aside>
+
+  <!--  Contact Section -->
+  <section id="contact" class="contact-section">
+    <div class="contact-container">
+      <h2>Contact Us</h2>
+
+      <form action="https://formspree.io/f/yourformid" method="POST" class="contact-form">
+        <input type="text" name="name" placeholder="Your Name" required />
+        <input type="email" name="email" placeholder="Your Email" required />
+        <textarea name="message" rows="5" placeholder="Your Message" required></textarea>
+        <button type="submit">Send Message</button>
+      </form>
+
+      <div class="contact-links">
+        <a href="https://wa.me/91989768976" target="_blank" class="whatsapp-link">
+          <i class="fab fa-whatsapp"></i> Chat on WhatsApp
+        </a>
+
+        <a href="https://instagram.com/codecrush_07" target="_blank" class="instagram-link">
+          <i class="fab fa-instagram"></i> Follow on Instagram
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="mega-footer">
+    <div class="footer-top">
+      <div class="footer-cols">
+        <div class="footer-col">
+          <h3>Quick Links</h3>
+          <ul>
+            <li><a href="#">Ask the Experts</a></li>
+            <li><a href="#">Blog</a></li>
+            <li><a href="#">Careers</a></li>
+            <li><a href="#contact">Contact Us</a></li>
+            <li><a href="#">FAQs</a></li>
+            <li><a href="#">Health Help</a></li>
+            <li><a href="#">Herb Finder</a></li>
+            <li><a href="#">Loyalty Program</a></li>
+            <li><a href="#">Research Papers</a></li>
+            <li><a href="#">Store Locator</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h3>Policies</h3>
+          <ul>
+            <li><a href="#">Refund Policy</a></li>
+            <li><a href="#">Terms of Service</a></li>
+            <li><a href="#">Shipping</a></li>
+            <li><a href="#">Returns & Cancellation</a></li>
+            <li><a href="#">Terms of Use</a></li>
+            <li><a href="#">Privacy Policy</a></li>
+          </ul>
+        </div> 
+
+        <div class="footer-col newsletter">
+          <h3>Subscribe to Our Newsletter!</h3>
+          <p>By entering your email, you agree to our Terms of Service and Privacy Policy.</p>
+          <form class="newsletter-form">
+            <input type="email" placeholder="Enter your email" required />
+            <button type="submit">Subscribe</button>
+          </form>
+          <div class="social-icons">
+            <a href="#"><i class="fab fa-instagram"></i></a>
+            <a href="#"><i class="fab fa-facebook-f"></i></a>
+            <a href="#"><i class="fab fa-youtube"></i></a>
+            <a href="#"><i class="fab fa-twitter"></i></a>
+          </div>
+        </div>
+
+        <div class="footer-col contact-info">
+          <h3>Contact Us</h3>
+          <p><strong>Himalaya Wellness Store</strong><br>Delhi - 110041</p>
+          <p>📞 <strong>Call:</strong> 1–800–308–2930<br>🕐 Mon–Fri: 9:00am – 5:00pm</p>
+          <p>📧 <strong>Email:</strong> contactus@himalayawellness.com</p>
+          <p>💬 <strong>WhatsApp:</strong> 7655391***</p>
+          <a href="#">Report Product Related Issues</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <p>© 2025 Himalaya Wellness Company. All Rights Reserved.</p>
+      <p class="footer-note">
+        Information on this website is provided for informational purposes and is not a substitute for advice from your
+        own physician or other medical professionals.
+        This website is meant for use by Indian residents only. The product pack shots on the website are for
+        representation purposes only.
+        The actual product may have slight variations in appearance and price.
+      </p>
+    </div>
+  </footer>
+  <script src="script.js"></script>
+</body>
+
+</html> 
